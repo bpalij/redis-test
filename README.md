@@ -1,6 +1,6 @@
 # Redis, Mongoose, Express tutorial
 
-Based on https://dev.to/fredabod/building-a-redis-powered-nodejs-application-a-step-by-step-guide-4jeb but with better file structure, tested on Mac ARM, node version 22.19.0, some setup is different
+Based on tutorial https://dev.to/fredabod/building-a-redis-powered-nodejs-application-a-step-by-step-guide-4jeb but with better file structure, tested on Mac ARM, node version 22.19.0, some setup is different
 
 ## Setup
 
@@ -9,5 +9,5 @@ Based on https://dev.to/fredabod/building-a-redis-powered-nodejs-application-a-s
 3. Use `.env.example` to create `.env` (default local enviroment may work as it is)
 4. `npm install`
 5. `node server.js`
-6. You can run requests like described in https://dev.to/fredabod/building-a-redis-powered-nodejs-application-a-step-by-step-guide-4jeb
+6. You can run requests like described in tutorial https://dev.to/fredabod/building-a-redis-powered-nodejs-application-a-step-by-step-guide-4jeb
 
